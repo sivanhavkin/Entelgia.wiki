@@ -1,5 +1,5 @@
-Home
-Philosophy
-Usage & Adaptation
-Architecture
-Status
+- [Home](Home)
+- [Philosophy & Motivation](Philosophy-&-Motivation)
+- [How to Use This Repository](How-to-Use-This-Repository)
+- [Architecture (High Level)](Architecture-High-Level)
+- [Status & Evolution](Status-&-Evolution)
