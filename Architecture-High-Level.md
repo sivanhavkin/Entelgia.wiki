@@ -2,11 +2,11 @@ Entelgia is organized as a set of loosely coupled components that interact throu
 
 The architecture is designed to be explorable rather than rigid, prioritizing clarity of roles over strict separation or formal interfaces.
 
-Core Concepts
+**Core Concepts**
 
 At a high level, the system revolves around a small number of conceptual components:
 
-Agent
+**Agent**
 
 The Agent represents the main execution loop.
 
@@ -23,7 +23,7 @@ Advancing the system through time
 The agent is not stateless.
 Its behavior is influenced by memory, internal signals, and prior activity.
 
-Memory
+**Memory**
 
 Memory is treated as a persistent influence, not just storage.
 
@@ -39,7 +39,7 @@ Change over time
 
 Memory is allowed to affect future interpretation and behavior.
 
-Internal State / Emotion
+**Internal State / Emotion**
 
 Internal state represents symbolic or weighted signals that bias behavior.
 
@@ -53,7 +53,7 @@ Modify response tendencies
 
 This layer is functional rather than expressive — it exists to shape behavior, not to simulate human emotion.
 
-Observer / Reflection
+**Observer / Reflection**
 
 The observer layer allows the system to treat itself as data.
 
@@ -71,7 +71,7 @@ Observation is part of the system loop, not an external monitoring tool.
 
 Execution Flow (Conceptual)
 
-A simplified view of the system flow:
+**A simplified view of the system flow:**
 
 Input or context is received
 
@@ -85,7 +85,7 @@ Internal state and memory are updated
 
 This loop repeats, allowing behavior to evolve over time.
 
-Design Principles
+**Design Principles**
 
 Concepts over implementation
 The architecture emphasizes ideas rather than fixed code structure.
@@ -96,7 +96,7 @@ Components are designed to be extracted, removed, or replaced.
 Evolution over stability
 Structural changes are expected as understanding deepens.
 
-Not a Framework
+**Not a Framework**
 
 This architecture is not intended to be:
 
@@ -108,7 +108,7 @@ A production-ready framework
 
 It is a thinking structure, expressed through code.
 
-Closing Note
+**Closing Note**
 
 The architecture is intentionally incomplete.
 
