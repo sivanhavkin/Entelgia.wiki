@@ -1,10 +1,10 @@
-This repository is not intended to be used as-is.
+**This repository is not intended to be used as-is.**
 
-Entelgia is offered as a flexible, experimental codebase meant to be read, explored, extracted from, and adapted to other contexts.
+**Entelgia is offered as a flexible, experimental codebase meant to be read, explored, extracted from, and adapted to other contexts.**
 
 You do not need to understand or use the entire system to benefit from it.
 
-Intended Ways of Using This Code
+**Intended Ways of Using This Code**
 
 You are encouraged to use this repository in any of the following ways:
 
@@ -20,7 +20,7 @@ By treating the code as a sketch rather than a framework
 
 Forking, modifying, and reshaping the code is expected.
 
-You Do Not Need to Use Everything
+**You Do Not Need to Use Everything**
 
 Entelgia is intentionally layered and exploratory.
 
@@ -36,7 +36,7 @@ Keep only a single idea and discard the rest
 
 The value of this repository lies in concepts, not completeness.
 
-Where to Start
+**Where to Start**
 
 If you are new to the codebase, a good approach is:
 
@@ -50,7 +50,7 @@ Extract or rewrite that concept in isolation
 
 There is no “correct” entry point.
 
-Experimental Nature
+**Experimental Nature**
 
 This project is evolving.
 
@@ -59,7 +59,7 @@ Backward compatibility and API stability are not goals.
 
 If you depend on this code, treat it as a snapshot — not a dependency.
 
-Contribution vs. Adoption
+**Contribution vs. Adoption**
 
 You are welcome to open issues or share thoughts, but there is no expectation to contribute back.
 
@@ -67,7 +67,7 @@ This repository prioritizes adoption and reinterpretation over collaboration.
 
 If the code helps you think differently or build something new, it has served its purpose.
 
-Final Note
+**Final Note**
 
 This project is offered openly.
 
