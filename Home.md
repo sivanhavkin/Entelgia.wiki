@@ -68,6 +68,5 @@ This instability is part of the process, not a flaw.
 
 This project is offered openly.
 
-Take from it what resonates,
-adapt what you need,
-and leave the rest.
+********This architectural outline reflects the original research direction and conceptual design
+developed by Sivan Havkin as part of the Entelgia project.
