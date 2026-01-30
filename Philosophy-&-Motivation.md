@@ -1,10 +1,9 @@
-Entelgia was created from the belief that intelligence is not only about output, accuracy, or optimization.
-
-It emerges from internal structure.
+**Entelgia was created from the belief that intelligence is not only about output, accuracy, or optimization.**
+**It emerges from internal structure.**
 
 This project starts from the assumption that behavior is shaped over time by memory, internal state, and the system’s own history — not only by the immediate prompt or input.
 
-Internal State Matters
+**Internal State Matters**
 
 Most AI systems are designed to be stateless or minimally stateful.
 
@@ -19,7 +18,7 @@ Past experience leaves traces that shape future behavior
 The system is not meant to be “objective” in the classical sense.
 It is meant to be internally consistent.
 
-Emotion as Signal, Not Simulation
+**Emotion as Signal, Not Simulation**
 
 Emotion in Entelgia is not an attempt to imitate human feelings.
 
@@ -33,7 +32,7 @@ They affect how information is stored and recalled
 
 Emotion here is functional, not performative.
 
-Reflection and Observation
+**Reflection and Observation**
 
 A core idea behind Entelgia is that systems can benefit from observing themselves.
 
@@ -47,7 +46,7 @@ Detect patterns over time
 
 Treat behavior as data, not just output
 
-An Experimental Stance
+**An Experimental Stance**
 
 Entelgia is not a claim about what intelligence is.
 
@@ -61,7 +60,7 @@ Questions are embedded into the system rather than answered upfront
 
 Stability, clarity, and elegance may emerge — but they are outcomes, not prerequisites.
 
-Closing Thought
+**Closing Thought**
 
 This project does not aim to provide answers.
 
