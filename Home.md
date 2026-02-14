@@ -150,55 +150,38 @@ This structure reflects the separation between:
 * **Testing & validation** (security + dialogue behavior)
 * **Documentation & research materials**
 
-The modular design allows experimentation without modifying the core system.
-
-
-📚 Wiki Navigation Explore detailed documentation:
-
-**Conceptual Foundation **
-🎯 Philosophy & Motivation – Why Entelgia exists 
-🏗️ Architecture (High Level) – System design 
-📊 Status & Evolution – Roadmap & history Practical Guides 
-🚀 How to Use This Repository – Installation & usage External Resources 
-📄 README – Main docs 
-📋 Changelog – Versions 
-📜 Whitepaper – Theory 
-🌟 Key Features Core System 
-🤖 Multi-agent dialogue (Socrates, Athena, Fixy) 
-💾 Persistent memory (STM + LTM) 
-🔐 Memory security (HMAC-SHA256) 
-💭 Emotion tracking with intensity metrics 
-🌙 Dream cycles (memory promotion) 
-👁️ Meta-cognition (observer-based) 
-🆕 Enhanced Dialogue (v2.2.0) 
-🎭 Dynamic speakers (context-aware) 
-🌱 6 seed strategies (varied prompts) 
-🧠 Rich context (8 turns + 6 thoughts + 5 memories) 
-🔍 Smart Fixy (need-based intervention)
+**The modular design allows experimentation without modifying the core system.**
 
 **💡 Philosophy** "Internal state is not noise—it is signal."
 
 Entelgia believes that:
 
 💾 Memory shapes behavior over time 
+
 💭 Emotions are functional signals (not simulations) 
+
 👁️ Self-observation enables improvement 
+
 🆕 Structure enables emergence (patterns cannot be forced) 
+
 🆕 Variety prevents stagnation (single templates limit growth) 
 
 **📞 Getting Help**
+
 🐛 Issues: GitHub Issues 
+
 💬 Discussions: GitHub Discussions 
+
 📧 Contact: Open an issue for questions 
 
-**📜 Final Note**
+ **📜 Final Note**
  This project is offered openly.
 
-The architectural outline reflects research by Sivan Havkin as part of the Entelgia project.
+ The architectural outline reflects research by Sivan Havkin as part of the Entelgia project.
 
 Recent enhancements (v2.2.0) continue exploring how dialogue structure and cognitive variety influence emergent system behavior.
 
-These pages describe evolving concepts—exploratory documentation, not fixed specifications.
+ These pages describe evolving concepts—exploratory documentation, not fixed specifications.
 
 👤 Maintainer Created and maintained by Sivan Havkin
 
