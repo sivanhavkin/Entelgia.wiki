@@ -97,6 +97,7 @@ README.md - Main documentation
 Changelog.md - Version history
 whitepaper.md - Theoretical foundation
 Wiki pages - Conceptual documentation
+
 Quick Start
 # Clone repository
 git clone https://github.com/sivanhavkin/Entelgia.git
@@ -122,13 +123,44 @@ pytest tests/ -v
 
 📚 Wiki Navigation Explore detailed documentation:
 
-Conceptual Foundation 🎯 Philosophy & Motivation – Why Entelgia exists 🏗️ Architecture (High Level) – System design 📊 Status & Evolution – Roadmap & history Practical Guides 🚀 How to Use This Repository – Installation & usage External Resources 📄 README – Main docs 📋 Changelog – Versions 📜 Whitepaper – Theory 🌟 Key Features Core System 🤖 Multi-agent dialogue (Socrates, Athena, Fixy) 💾 Persistent memory (STM + LTM) 🔐 Memory security (HMAC-SHA256) 💭 Emotion tracking with intensity metrics 🌙 Dream cycles (memory promotion) 👁️ Meta-cognition (observer-based) 🆕 Enhanced Dialogue (v2.2.0) 🎭 Dynamic speakers (context-aware) 🌱 6 seed strategies (varied prompts) 🧠 Rich context (8 turns + 6 thoughts + 5 memories) 🔍 Smart Fixy (need-based intervention)
+**Conceptual Foundation **
+🎯 Philosophy & Motivation – Why Entelgia exists 
+🏗️ Architecture (High Level) – System design 
+📊 Status & Evolution – Roadmap & history Practical Guides 
+🚀 How to Use This Repository – Installation & usage External Resources 
+📄 README – Main docs 
+📋 Changelog – Versions 
+📜 Whitepaper – Theory 
+🌟 Key Features Core System 
+🤖 Multi-agent dialogue (Socrates, Athena, Fixy) 
+💾 Persistent memory (STM + LTM) 
+🔐 Memory security (HMAC-SHA256) 
+💭 Emotion tracking with intensity metrics 
+🌙 Dream cycles (memory promotion) 
+👁️ Meta-cognition (observer-based) 
+🆕 Enhanced Dialogue (v2.2.0) 
+🎭 Dynamic speakers (context-aware) 
+🌱 6 seed strategies (varied prompts) 
+🧠 Rich context (8 turns + 6 thoughts + 5 memories) 
+🔍 Smart Fixy (need-based intervention)
 
-💡 Philosophy "Internal state is not noise—it is signal."
+**💡 Philosophy** "Internal state is not noise—it is signal."
 
 Entelgia believes that:
 
-💾 Memory shapes behavior over time 💭 Emotions are functional signals (not simulations) 👁️ Self-observation enables improvement 🆕 Structure enables emergence (patterns cannot be forced) 🆕 Variety prevents stagnation (single templates limit growth) 📞 Getting Help 🐛 Issues: GitHub Issues 💬 Discussions: GitHub Discussions 📧 Contact: Open an issue for questions 📜 Final Note This project is offered openly.
+💾 Memory shapes behavior over time 
+💭 Emotions are functional signals (not simulations) 
+👁️ Self-observation enables improvement 
+🆕 Structure enables emergence (patterns cannot be forced) 
+🆕 Variety prevents stagnation (single templates limit growth) 
+
+**📞 Getting Help**
+🐛 Issues: GitHub Issues 
+💬 Discussions: GitHub Discussions 
+📧 Contact: Open an issue for questions 
+
+**📜 Final Note**
+ This project is offered openly.
 
 The architectural outline reflects research by Sivan Havkin as part of the Entelgia project.
 
@@ -138,8 +170,13 @@ These pages describe evolving concepts—exploratory documentation, not fixed sp
 
 👤 Maintainer Created and maintained by Sivan Havkin
 
-📊 Quick Stats Version: v2.1.1 (stable) | v2.2.0 (dev) Tests: 24/24 passing ✅ License: MIT Status: Research / Production Hybrid Last Updated: February 2026 Entelgia is an open, experimental system.
+📊 Quick Stats 
+Version: v2.1.1 (stable) | v2.2.0 (dev) 
+Tests: 24/24 passing ✅ 
+License: MIT Status: Research / Production Hybrid 
+Last Updated: 14 February 2026 
+Entelgia is an open, experimental system.
 
-Feedback, questions, and independent adaptations are welcome—but there is no obligation to contribute back.
+**Feedback, questions, and independent adaptations are welcome—but there is no obligation to contribute back.**
 
-"Use what is useful. Change what does not fit. Let the rest go."
+**"Use what is useful. Change what does not fit. Let the rest go."**
