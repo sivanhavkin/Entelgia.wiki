@@ -6,47 +6,47 @@ You do not need to understand or use the entire system to benefit from it.
 
 **Intended Ways of Using This Code**
 
-You are encouraged to use this repository in any of the following ways:
+-You are encouraged to use this repository in any of the following ways:
 
-As a reference architecture for systems with internal state
+-As a reference architecture for systems with internal state
 
-As a source of ideas or patterns, not a strict implementation
+-As a source of ideas or patterns, not a strict implementation
 
-By extracting individual components (e.g. memory handling, agent loops)
+-By extracting individual components (e.g. memory handling, agent loops)
 
-By simplifying or refactoring parts to fit your own needs
+-By simplifying or refactoring parts to fit your own needs
 
-By treating the code as a sketch rather than a framework
+-By treating the code as a sketch rather than a framework
 
-Forking, modifying, and reshaping the code is expected.
+-Forking, modifying, and reshaping the code is expected.
 
 **You Do Not Need to Use Everything**
 
-Entelgia is intentionally layered and exploratory.
+-Entelgia is intentionally layered and exploratory.
 
 It is completely valid to:
 
-Ignore large parts of the code
+-Ignore large parts of the code
 
-Remove components you don’t need
+-Remove components you don’t need
 
-Rename classes and restructure files
+-Rename classes and restructure files
 
-Keep only a single idea and discard the rest
+-Keep only a single idea and discard the rest
 
-The value of this repository lies in concepts, not completeness.
+-The value of this repository lies in concepts, not completeness.
 
 **Where to Start**
 
 If you are new to the codebase, a good approach is:
 
-Read the main agent loop to understand the system’s flow
+-Read the main agent loop to understand the system’s flow
 
-Look at how memory or internal state is represented
+-Look at how memory or internal state is represented
 
-Identify one concept that feels relevant to your own project
+-Identify one concept that feels relevant to your own project
 
-Extract or rewrite that concept in isolation
+-Extract or rewrite that concept in isolation
 
 There is no “correct” entry point.
 
