@@ -143,6 +143,7 @@ python test_enhanced_dialogue.py
 
 # Memory security tests (19 tests)
 pytest tests/ -v
+```
 
 📂 Repository Structure
 Entelgia/
