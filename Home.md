@@ -1,78 +1,82 @@
 # 🏠 Entelgia – Overview
 
-_Entelgia is an experimental AI project exploring how internal structures—such as memory, emotion, and reflection—shape behavior through multi-agent dialogue._
+_Entelgia is an experimental AI system exploring how internal structure—memory, emotion, reflection—shapes behavior via multi-agent dialogue._
 
-This repository is **not a finished product** and **not a production framework**.  
-It is a working, evolving architecture to be **read, adapted, simplified, or reshaped** for your own purpose.
+This repository iד a **working, evolving architecture** — meant to be read, adapted, simplified, or reshaped for your own research and development.
 
-The project treats AI not just as an output generator, but as a system with _internal state_, _history_, _self-referential processes_, and _dialogue-driven reasoning_.
+**Entelgia’s approach:**
+AI is not just about generating output, but about _internal state_, _history_, _self-reference_, and _dialogue-driven reasoning_.
 
 ---
 
-## 🆕 Recent Evolution (v2.2.0 – Development)
+## 🆕 Recent Evolution (v2.2.0)
 
-The latest development phase brings:
+Latest developments introduce:
 
-- **Dynamic speaker selection:** context-aware turn-taking (beyond fixed alternation)
-- **Varied seed strategies:** 6 different cognitive approaches (analogy, disagreement, reflection, etc.)
-- **Rich context enrichment:** dialogue history, agent thoughts, and memory integration
-- **Need-based meta-cognition:** Observer “Fixy” intervenes only when patterns trigger
+- **Dynamic speaker selection:** Context-aware turn-taking instead of mechanical alternation
+- **Varied seed strategies:** Six cognitive approaches (analogy, disagreement, reflection, etc.)
+- **Rich context enrichment:** Integration of dialogue history, thoughts, and memories
+- **Need-based meta-cognition:** The Fixy observer only intervenes when patterns actually warrant it
 
-These advances represent a shift from mechanical dialogue to adaptive conversation—while keeping internal state at the heart of the system.
+These reflect Entelgia’s evolution from mechanical dialogue to **adaptive conversation**, while always maintaining _meaningful internal state_.
 
 ---
 
 ## 🎯 Purpose
 
-Entelgia does **not** aim to simulate human intelligence or consciousness.  
-Instead, it explores key questions:
+**Entelgia does _not_ aim to simulate human intelligence or consciousness.**  
+Rather, it seeks to explore questions such as:
 
-- **How does memory influence behavior over time?**
-- **What happens when symbolic or emotional states are treated as first-class?**
-- **How can reflection/observation be built into the core loop?**
-- 🆕 **How do cognitive strategy and dialogue variety affect emergence?**
-- 🆕 **Can meta-cognitive intervention be “need-based”?**
+- How does **memory** influence behavior over time?
+- What if emotional/symbolic states are _first-class_ citizens in computation?
+- How can **reflection and observation** be embedded into a core AI loop?
+- 🆕 How do varied cognitive strategies affect dialogue quality and emergence?
+- 🆕 Can meta-cognitive intervention be _need-based_ instead of scheduled?
 
-This repo is a _conceptual and practical starting point_, not a final answer.
+This repository is a **conceptual and practical starting point** – not a final answer.
 
 ---
 
-## 👩‍💻 How YOU Can Use This Code
+## 👩‍💻 How to Use This Code
 
-- **Extract ideas or components**
-- **Refactor, simplify, and redesign** as you see fit
-- **Build from concepts, not implementation details**
-- **Adapt parts of the system for your own projects or research**
-- **Experiment easily with dialogue structures (the modular design makes this simple)**
-- **You do NOT need the whole architecture to benefit**
+You are encouraged to:
 
-> If you take only one thing: _Treat internal state as meaningful, not just code._
+- Extract ideas or components
+- Refactor, simplify, or redesign the architecture
+- Use _concepts_ rather than exact implementation
+- Adapt parts of the system to your own projects or experiments
+- Experiment with dialogue strategies (the modular design makes this easy)
+
+> You do **not** need to adopt the entire structure to benefit.  
+> If you only take one thing: **treat internal state as meaningful**—not just code layout.
 
 ---
 
 ## 🏗️ High-Level Architecture
 
-- **Agent:** Main loop driving perception, decision, and action through dialogue
-- **Memory:** Short/long-term information, persistent and evolving
-- **Emotion / Internal State:** Symbolic or weighted signals biasing behavior
-- **Observer / Reflection:** Logs, monitors, and reinterprets system activity
-- **Dialogue Engine:** Dynamic speaker and seed selection for richer conversations
-- **Context Manager:** Smart integration of history, thoughts, and memory into prompts
+**Conceptual core ideas:**
 
-_Names, boundaries, and implementations may change as the project evolves._
+- **Agent:** The main loop for perception, decision, and action via dialogue
+- **Memory:** Short- and long-term info (with persistence and change over time)
+- **Emotion / Internal State:** Symbolic/weighted signals influencing behavior and interpretation
+- **Observer / Reflection:** Logs, monitors, or reinterprets the system's own activity
+- **Dialogue Engine:** Dynamic speakers and varied seed generation for richer conversations
+- **Context Manager:** Smart integration of dialogue history, thoughts, and memories into agent prompts
+
+> _Names, boundaries, and implementations may change as the project evolves._
 
 ---
 
 ## 🚦 Project Status
 
-| Branch       | Description            | Status       |
-| ------------ | --------------------- | ------------ |
-| v2.1.1       | Current Stable Release | ✅ Stable    |
-| v2.2.0 (main)| Enhanced Dialogue      | 🚧 In Dev    |
+| Branch           | Description            | Status           |
+| ---------------- | --------------------- | ---------------- |
+| **v2.1.1**       | Stable Release         | ✅ Stable        |
+| **v2.2.0 (main)**| Enhanced Dialogue      | 🚧 In Development|
 
-- **Intentional instability/experimentation.** Classes, structure, and concepts may shift as understanding deepens.
-- Modular dialogue components in `entelgia/` reflect an architectural evolution.
-- Feedback and adaptation are welcome—**no obligation to contribute back.**
+- Experimental and intentionally unstable.
+- Modular dialogue (under `entelgia/`) reflects architectural maturation and flexibility.
+- Feedback and independent adaptations are welcome. There’s no obligation to contribute back.
 
 ---
 
@@ -80,31 +84,31 @@ _Names, boundaries, and implementations may change as the project evolves._
 
 ```text
 Entelgia/
-├── Entelgia_production_meta.py      # Main orchestrator (~2,600 lines)
+├── Entelgia_production_meta.py      # Main system orchestrator (~2,600 lines)
 │
 ├── entelgia/                        # 🆕 Enhanced dialogue module
-│   ├── dialogue_engine.py           # Dynamic speakers & varied seeds
+│   ├── dialogue_engine.py           # Dynamic speakers + varied seeds
 │   ├── enhanced_personas.py         # Character definitions
 │   ├── context_manager.py           # Context enrichment
 │   └── fixy_interactive.py          # Need-based observer
 │
-├── demo_enhanced_dialogue.py        # Quick 10-turn demo
+├── demo_enhanced_dialogue.py        # Quick 10-turn demonstration
 ├── test_enhanced_dialogue.py        # Dialogue tests (5)
 │
-├── tests/                           # Security tests (19)
+├── tests/                           # Memory security tests (19)
 │
 ├── README.md                        # Main documentation
 ├── Changelog.md                     # Version history
 ├── whitepaper.md                    # Theoretical foundation
 └── requirements.txt                 # Dependencies
 ```
+
 ---
 
-
-## 🔎 Quick Start
+## 🚀 Quick Start
 
 ```bash
-# Clone repository
+# Clone the repository
 git clone https://github.com/sivanhavkin/Entelgia.git
 cd Entelgia
 
@@ -112,7 +116,7 @@ cd Entelgia
 pip install -r requirements.txt
 ollama pull phi3
 
-# Run enhanced dialogue demo (recommended)
+# Run enhanced dialogue demo (recommended for first run)
 python demo_enhanced_dialogue.py
 
 # Run full system
@@ -127,41 +131,40 @@ pytest tests/ -v
 
 ---
 
-## 💡 Philosophy
+## 🧠 Philosophy
 
 > _"Internal state is not noise—it is signal."_
 
-- 💾 Memory shapes behavior over time
-- 💭 Emotions are **functional signals** (not mere simulation)
-- 👁️ Self-observation enables improvement
-- 🆕 Structure enables emergent patterns
-- 🆕 Variety prevents stagnation
+- 💾 Memory shapes behavior over time  
+- 💭 Emotions are **functional signals** (not simulations)  
+- 👁️ Self-observation enables improvement  
+- 🆕 Structure enables emergence (patterns can’t be forced)  
+- 🆕 Variety prevents stagnation (single templates limit growth)
 
 ---
 
 ## 📞 Getting Help
 
-- 🐛 **Issues:** [GitHub Issues](https://github.com/sivanhavkin/Entelgia/issues)
-- 💬 **Discussions:** [GitHub Discussions](https://github.com/sivanhavkin/Entelgia/discussions)
-- 📧 **Contact:** Open an issue for any question
+- 🐛 Issues: [GitHub Issues](https://github.com/sivanhavkin/Entelgia/issues)
+- 💬 Discussions: [GitHub Discussions](https://github.com/sivanhavkin/Entelgia/discussions)
+- 📧 Contact: Open an issue for questions
 
 ---
 
-## 📝 Final Note
+## 📜 Final Note
 
-This project is offered openly.<br>
-_The outline and research reflect work by Sivan Havkin as part of Entelgia._
+This project is offered openly.  
+The architecture reflects research by Sivan Havkin and is always evolving.
 
-Recent enhancements push forward the exploration of dialogue structure and emergent intelligence.
+Recent enhancements (v2.2.0) continue to explore how dialogue structure and cognitive variety shape emergent system behavior.
 
 > _Use what is useful. Change what does not fit. Let the rest go._
 
 ---
 
 👤 **Maintainer:** Sivan Havkin  
-
 📊 **Quick Stats:**  
-Version: v2.2.0 (stable)  
+Version: v2.2.0 (dev)  
 Tests: 24/24 passing ✅  
 License: MIT  
 Status: Research / Production Hybrid  
