@@ -162,7 +162,7 @@ Recent enhancements (v2.2.0) continue to explore how dialogue structure and cogn
 
 👤 **Maintainer:** Sivan Havkin  
 📊 **Quick Stats:**  
-Version: v2.2.0 (dev)  
+Version: v2.2.0   
 Tests: 24/24 passing ✅  
 License: MIT  
 Status: Research / Production Hybrid  
