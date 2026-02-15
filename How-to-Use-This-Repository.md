@@ -1,77 +1,76 @@
-**This repository is not intended to be used as-is.**
+# How to Use This Repository
 
-**Entelgia is offered as a flexible, experimental codebase meant to be read, explored, extracted from, and adapted to other contexts.**
+_This codebase is not intended for plug-and-play use._
 
-You do not need to understand or use the entire system to benefit from it.
+Entelgia is an experimental, flexible platform designed to be **read, explored, extracted from, and adapted** to new contexts.  
+You **do not** need to understand or use the entire system to benefit from it.
 
-**Intended Ways of Using This Code**
+---
 
--You are encouraged to use this repository in any of the following ways:
+## ✅ Recommended Ways to Use This Code
 
--As a reference architecture for systems with internal state
+You are encouraged to use Entelgia in any of these ways:
 
--As a source of ideas or patterns, not a strict implementation
+- **As a reference architecture** for building systems with persistent state and agent-based design.
+- **For ideas and patterns** — not as a strict ready-made solution.
+- **By extracting components**, e.g. memory handling or agent loops, for your own needs.
+- **By simplifying or refactoring** selected parts to suit your use-case.
+- **As a sketch, not a framework** — fork, modify, and reshape as you wish.
 
--By extracting individual components (e.g. memory handling, agent loops)
+---
 
--By simplifying or refactoring parts to fit your own needs
+## 🧩 You Do Not Need to Use Everything
 
--By treating the code as a sketch rather than a framework
+Entelgia is **layered and exploratory** on purpose.  
+It is perfectly valid to:
 
--Forking, modifying, and reshaping the code is expected.
+- Ignore code that’s not relevant
+- Remove unneeded modules or features
+- Rename classes and restructure files
+- Keep only a single idea and discard the rest
 
-**You Do Not Need to Use Everything**
+> **The value here is in concepts – not completeness.**
 
--Entelgia is intentionally layered and exploratory.
+---
 
-It is completely valid to:
+## 🚦 Where to Start
 
--Ignore large parts of the code
+If you’re new to the project:
 
--Remove components you don’t need
+1. **Read the main agent loop** to understand overall flow
+2. **Examine how memory and internal state are represented**
+3. **Identify a single relevant concept** for your needs
+4. **Extract or rewrite that piece in isolation**
 
--Rename classes and restructure files
+There’s no “correct” entry point.
 
--Keep only a single idea and discard the rest
+---
 
--The value of this repository lies in concepts, not completeness.
+## ⚗️ Experimental Nature — API Stability
 
-**Where to Start**
+- This project is always evolving.
+- Names, structures, and class boundaries may change at any time.
+- **Backward compatibility and stable APIs are _not_ priorities.**
+- If you depend on this code, treat it as a _snapshot_ rather than a versioned dependency.
 
-If you are new to the codebase, a good approach is:
+---
 
--Read the main agent loop to understand the system’s flow
+## 🤝 Contribution vs. Adoption
 
--Look at how memory or internal state is represented
+- You are welcome to open issues, ask questions, or share thoughts.
+- **However, there’s no expectation/requirement to contribute.**
+- The *primary goal* of this repo is adoption, reinterpretation, and inspiration — not collaboration or maintenance.
 
--Identify one concept that feels relevant to your own project
+> _If this code helps you think differently or build something new, it has served its purpose._
 
--Extract or rewrite that concept in isolation
+---
 
-There is no “correct” entry point.
+## 📝 Final Note
 
-**Experimental Nature**
+- **Use what is useful.**
+- **Change what does not fit.**
+- **Let the rest go.**
 
-This project is evolving.
+---
 
-Names, structures, and class boundaries may change over time.
-Backward compatibility and API stability are not goals.
-
-If you depend on this code, treat it as a snapshot — not a dependency.
-
-**Contribution vs. Adoption**
-
-You are welcome to open issues or share thoughts, but there is no expectation to contribute back.
-
-This repository prioritizes adoption and reinterpretation over collaboration.
-
-If the code helps you think differently or build something new, it has served its purpose.
-
-**Final Note**
-
-This project is offered openly.
-
-Use what is useful.
-Change what does not fit.
-Let the rest go.
-
+_Last updated: 2026-02-15_
