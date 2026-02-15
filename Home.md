@@ -168,4 +168,4 @@ License: MIT
 Status: Research / Production Hybrid  
 _Last Updated: 15 February 2026_
 
-- 📊 [See full Evaluation Report](docs/Evaluation-Report.md)
+[See full Evaluation Report](../wiki/PROJECT-AUDIT)
