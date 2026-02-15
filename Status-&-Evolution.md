@@ -1,81 +1,82 @@
-**Status & Evolution**
+# 🔄 Status & Evolution
 
-Entelgia is an ongoing experiment.
+_Entelgia is an ongoing experiment — a system that is constantly evolving in structure, naming, and inner logic._  
+Change is not only expected, but **part of the design**.
 
-This repository represents a snapshot of a system that is actively evolving in structure, naming, and internal logic.
+---
 
-Change is not only expected — it is part of the design.
+## 📊 Current Status
 
-**Current Status**
+At this stage, Entelgia is best understood as:
 
-At its current stage, Entelgia should be understood as:
+- An **exploratory architecture**
+- A **working sketch** (not a finalized system)
+- A space for **testing ideas through code**
 
-An exploratory architecture
+> **Learning and refinement are prioritized over completeness or “stability.”**
 
-A working sketch rather than a finalized system
+---
 
-A space for testing ideas through code
+## 📈 Evolution Over Time
 
-**The project prioritizes learning and refinement over completeness or stability.**
+As Entelgia evolves, you can expect changes in:
 
-**Evolution Over Time**
+- Class names and boundaries
+- File structure and organization
+- Internal representations (memory, state)
+- Execution flow & core responsibilities
 
-As the system evolves, the following may change:
+These changes are **intentional**.  
+They reflect evolving understanding — not instability or indecision.
 
-Class names and boundaries
+---
 
-File structure and organization
+## ⛔ No Backward Compatibility Guarantee
 
-Internal representations of memory or state
+This project is **not** concerned with maintaining backward compatibility.  
+If you rely on this code, treat it as:
 
-Execution flow and responsibilities
+- A **reference**
+- A **source of ideas**
+- A **snapshot in time**
 
-These changes are intentional and reflect shifts in understanding, not instability or indecision.
+_Not as a stable dependency!_
 
-**No Backward Compatibility Guarantee**
+---
 
-Backward compatibility is not a goal of this project.
+## 🧭 Direction, Not Roadmap
 
-If you rely on the code, treat it as:
+There is **no fixed roadmap**.  
+Development is guided by:
 
-A reference
+- Conceptual clarity
+- Internal coherence
+- Emergent insights from experimentation
 
-A source of ideas
+> Features may be added, removed, or reshaped as needed — always in service of the core intent.
 
-A snapshot in time
+---
 
-Rather than a dependency that will remain unchanged.
+## 👥 Relationship to Users
 
-Direction, Not Roadmap
+You are **not expected to**:
 
-**Entelgia does not follow a fixed roadmap.**
+- Track ongoing changes
+- Keep your fork in sync
+- Follow the project’s evolution
 
-Instead, development is guided by:
+If something here helps you — **take it, adapt it, and move forward independently.**
 
-Conceptual clarity
+---
 
-Internal coherence
+## 📝 Closing Perspective
 
-Emergent insights from experimentation
+Entelgia is **not** growing toward a predefined destination.  
+It is **evolving through open-ended exploration**.
 
-Features are added, removed, or reshaped when they no longer serve the core intent.
+> What remains constant?  
+> **A focus on internal structure, memory, and reflection as foundations for intelligent behavior.**
 
-**Relationship to Users**
+---
 
-You are not expected to:
-
-Track changes
-
-Keep your fork in sync
-
-Follow the project’s evolution
-
-If something here is useful, you are encouraged to take it and move forward independently.
-
-**Closing Perspective**
-
-Entelgia is not growing toward a predefined destination.
-
-It is evolving through exploration.
-
-What remains constant is the focus on internal structure, memory, and reflection as meaningful elements of intelligent behavior.
+_Last updated: 2026-02-15_
