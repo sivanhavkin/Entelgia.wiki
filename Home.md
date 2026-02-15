@@ -71,10 +71,8 @@ You are encouraged to:
 
 | Branch           | Description            | Status           |
 | ---------------- | --------------------- | ---------------- |
-| **v2.1.1**       | Stable Release         | ✅ Stable        |
-| **v2.2.0 (main)**| Enhanced Dialogue      | 🚧 In Development|
+| **v2.2.0 (main)**| Enhanced Dialogue      | Stable|
 
-- Experimental and intentionally unstable.
 - Modular dialogue (under `entelgia/`) reflects architectural maturation and flexibility.
 - Feedback and independent adaptations are welcome. There’s no obligation to contribute back.
 
