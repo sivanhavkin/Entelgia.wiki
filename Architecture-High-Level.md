@@ -1,116 +1,91 @@
-Entelgia is organized as a set of loosely coupled components that interact through a shared execution loop.
+# 🏗️ Architecture: High-Level Overview
 
-The architecture is designed to be explorable rather than rigid, prioritizing clarity of roles over strict separation or formal interfaces.
+_Entelgia is organized as a set of loosely coupled components that interact through a shared execution loop._  
+The architecture is designed to facilitate exploration and clarity of roles, not rigid separation or formal interfaces.
 
-**Core Concepts**
+---
 
-At a high level, the system revolves around a small number of conceptual components:
+## 🌟 Core Concepts
 
-**Agent**
+At a high level, the system revolves around a small set of conceptual building blocks:
 
-The Agent represents the main execution loop.
+### 1. **Agent**
+- Central execution loop
+- **Responsibilities:**
+  - Receives input or context
+  - Consults internal state
+  - Produces actions or responses
+  - Advances the system through time
+- **Stateful:** behavior is shaped by memory, signals, and history.
 
-It is responsible for:
+### 2. **Memory**
+- **Not just storage — memory acts as a persistent influence**
+- **Handles:**
+  - Short-term context
+  - Long-term accumulation
+  - Selective recall
+  - Change over time
+- Memory *actively* biases future interpretation and behavior.
 
-Receiving input or context
+### 3. **Internal State / Emotion**
+- Symbolic or weighted signals that bias behavior
+- **Functions:**
+  - Affect prioritization
+  - Influence interpretation
+  - Modify response tendencies
+- This layer shapes behavior functionally; it doesn’t simulate human emotion.
 
-Consulting internal state
+### 4. **Observer / Reflection**
+- Lets the system treat itself as data
+- **Roles:**
+  - Logging internal decisions
+  - Tracking behavioral patterns
+  - Reinterpreting past actions
+  - Supporting reflection over time
+- Observation is *internal* to the loop, not just external monitoring.
 
-Producing actions or responses
+---
 
-Advancing the system through time
+## 🔄 Execution Flow (Conceptual)
 
-The agent is not stateless.
-Its behavior is influenced by memory, internal signals, and prior activity.
+A simplified flow of the core system:
 
-**Memory**
+1. **Input** or context is received
+2. **Memory & internal state** are consulted
+3. **Agent produces** action or response
+4. **Observer records or reflects** on what happened
+5. **State/memory are updated**
+6. **Loop repeats:** evolving behavior over time
 
-Memory is treated as a persistent influence, not just storage.
+---
 
-Typical responsibilities include:
+## 🧭 Design Principles
 
-Short-term context
+- **Concepts over implementation:**  
+  Focus on architectural ideas, not fixed structures  
+- **Loose coupling:**  
+  All components can be replaced or removed — nothing is “locked in”
+- **Evolution over stability:**  
+  Structure may change as understanding deepens
 
-Long-term accumulation
+---
 
-Selective recall
+## 🚫 Not a Classical Framework
 
-Change over time
+> This architecture is **not**:
+> - A reusable library  
+> - A stable API  
+> - A production-ready framework  
 
-Memory is allowed to affect future interpretation and behavior.
+It is a *thinking structure* — a foundation for experimentation, adaptation, and reinterpretation.
 
-**Internal State / Emotion**
+---
 
-Internal state represents symbolic or weighted signals that bias behavior.
+## 📝 Closing Note
 
-These signals may:
+_The architecture is intentionally incomplete._  
+Its aim is not to prescribe, but to provide room for **experimentation and growth**.
 
-Affect prioritization
+---
 
-Influence interpretation
-
-Modify response tendencies
-
-This layer is functional rather than expressive — it exists to shape behavior, not to simulate human emotion.
-
-**Observer / Reflection**
-
-The observer layer allows the system to treat itself as data.
-
-This may include:
-
-Logging internal decisions
-
-Tracking behavioral patterns
-
-Reinterpreting past actions
-
-Supporting reflection over time
-
-Observation is part of the system loop, not an external monitoring tool.
-
-Execution Flow (Conceptual)
-
-**A simplified view of the system flow:**
-
-Input or context is received
-
-Memory and internal state are consulted
-
-The agent produces an action or response
-
-The observer records or reflects on the process
-
-Internal state and memory are updated
-
-This loop repeats, allowing behavior to evolve over time.
-
-**Design Principles**
-
-Concepts over implementation
-The architecture emphasizes ideas rather than fixed code structure.
-
-Loose coupling
-Components are designed to be extracted, removed, or replaced.
-
-Evolution over stability
-Structural changes are expected as understanding deepens.
-
-**Not a Framework**
-
-This architecture is not intended to be:
-
-A reusable library
-
-A stable API
-
-A production-ready framework
-
-It is a thinking structure, expressed through code.
-
-**Closing Note**
-
-The architecture is intentionally incomplete.
-
-Its purpose is not to prescribe a solution,
-but to create space for experimentation, reinterpretation, and growth.
+_Last updated: 2026-02-15_
