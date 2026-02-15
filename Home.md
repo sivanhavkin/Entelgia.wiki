@@ -167,3 +167,5 @@ Tests: 24/24 passing ✅
 License: MIT  
 Status: Research / Production Hybrid  
 _Last Updated: 15 February 2026_
+
+- 📊 [See full Evaluation Report](./docs/Entelgia-Repo-Evaluation-Report.md)
