@@ -31,7 +31,7 @@
 </ul>
 <p data-start="1570" data-end="1677">These elements create a system where behavior evolves across time rather than being generated in isolation.</p>
 <hr data-start="1679" data-end="1682">
-<h1 data-section-id="11odwjy" data-start="1684" data-end="1712">🆕 Recent Evolution (v2.x)</h1>
+<h1 data-section-id="11odwjy" data-start="1684" data-end="1712">🆕 Recent Evolution (v2.x) (V3.X) </h1>
 <p data-start="1714" data-end="1808">Recent versions significantly expanded the architecture beyond the earlier dialogue prototype.</p>
 <p data-start="1810" data-end="1832">Key additions include:</p>
 <p data-start="1834" data-end="1926"><strong data-start="1834" data-end="1863">Cognitive Core (CoreMind)</strong><br data-start="1863" data-end="1866">
