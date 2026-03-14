@@ -1,5 +1,3 @@
-How to Use This Repository
-
 Entelgia is not intended as a plug-and-play library.
 
 It is an experimental cognitive architecture designed to be studied, explored, and adapted.
