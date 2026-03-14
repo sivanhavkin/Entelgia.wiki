@@ -1,218 +1,191 @@
-🏗️ Architecture – High-Level Overview
+# Architecture — High-Level Overview
 
-Entelgia is organized as a set of loosely coupled cognitive components interacting through a shared execution loop.
+Entelgia is organized as a set of **loosely coupled cognitive components** interacting through a **shared execution loop**.
 
-The system is intentionally structured for clarity of roles and architectural experimentation, rather than strict modular boundaries or rigid interfaces.
+The system is intentionally structured for **clarity of roles** and **architectural experimentation**, rather than strict modular boundaries or rigid interfaces.
 
-The goal of the architecture is to explore how internal structure — memory, signals, dialogue, and observation — shapes system behavior over time.
+**Goal:** explore how internal structure — **memory**, **signals**, **dialogue**, and **observation** — shapes system behavior over time.
 
-🌟 Core Architectural Concepts
+---
+
+## 🌟 Core Architectural Concepts
 
 At a high level, the system revolves around several key building blocks.
 
-1️⃣ Agent
+---
 
-The Agent represents the central execution loop of the system.
+## 1) Agent
 
-Responsibilities include:
+The **Agent** represents the central execution loop of the system.
 
-receiving input or contextual information
+**Responsibilities include:**
+- receiving input or contextual information
+- consulting internal state and memory
+- generating actions or dialogue responses
+- advancing the system through time
 
-consulting internal state and memory
+Agents are **stateful** entities — their behavior is shaped by:
+- stored memories
+- internal signals
+- prior dialogue history
 
-generating actions or dialogue responses
+> In Entelgia, reasoning primarily unfolds through **multi-agent dialogue**.
 
-advancing the system through time
+---
 
-Agents are stateful entities — their behavior is shaped by:
+## 2) Memory
 
-stored memories
+Memory is treated as a **behavioral driver**, not merely storage.
 
-internal signals
+The architecture supports **layered memory**:
 
-prior dialogue history
+- **Short-Term Memory (STM)** — stores recent dialogue turns and internal thoughts  
+- **Long-Term Memory (LTM)** — persistent storage (SQLite) for significant experiences
 
-In Entelgia, reasoning primarily unfolds through multi-agent dialogue.
+**Memory mechanisms include:**
+- selective recall
+- emotional importance thresholds
+- contextual relevance filtering
+- dream-cycle resurfacing of suppressed memories
 
-2️⃣ Memory
+**Result:** past experience actively influences future behavior.
 
-Memory is treated as a behavioral driver, not merely storage.
+---
 
-The architecture supports layered memory:
+## 3) Internal State / Emotional Signals
 
-Short-Term Memory (STM)
-Stores recent dialogue turns and internal thoughts.
-
-Long-Term Memory (LTM)
-Persistent storage using SQLite for significant experiences.
-
-Memory mechanisms include:
-
-selective recall
-
-emotional importance thresholds
-
-contextual relevance filtering
-
-dream-cycle resurfacing of suppressed memories
-
-Past experience therefore actively influences future behavior.
-
-3️⃣ Internal State / Emotional Signals
-
-Internal signals represent symbolic or weighted state variables that bias reasoning.
+Internal signals represent symbolic or weighted state variables that **bias reasoning**.
 
 These signals influence:
+- attention allocation
+- interpretation of dialogue
+- response tendencies
+- memory persistence
 
-attention allocation
+**Examples include:**
+- emotional intensity
+- conceptual conflict
+- internal pressure metrics
 
-interpretation of dialogue
+> Emotion is treated as a **functional computational signal**, not a simulation of human feelings.
 
-response tendencies
+---
 
-memory persistence
+## 4) Dialogue Engine
 
-Examples include:
-
-emotional intensity
-
-conceptual conflict
-
-internal pressure metrics
-
-Emotion is treated here as a functional computational signal, not a simulation of human feelings.
-
-4️⃣ Dialogue Engine
-
-Dialogue is the primary reasoning structure in Entelgia.
-
+Dialogue is the **primary reasoning structure** in Entelgia.  
 Multiple agents interact to develop ideas through conversation.
 
-Core agents include:
+**Core agents include:**
+- **Socrates** — conceptual questioning and analytical probing  
+- **Athena** — synthesis and structured reasoning  
+- **Fixy** — observer agent responsible for diagnostics and meta-cognitive oversight  
 
-Socrates
-Conceptual questioning and analytical probing.
+**The dialogue system includes:**
+- dynamic speaker selection
+- multiple cognitive seed strategies
+- topic-aware style modulation
+- conflict and stagnation tracking
 
-Athena
-Synthesis and structured reasoning.
+**Result:** conversation becomes the mechanism through which reasoning evolves.
 
-Fixy
-Observer agent responsible for diagnostics and meta-cognitive oversight.
+---
 
-The dialogue system includes:
+## 5) Observer / Reflection
 
-dynamic speaker selection
+The observer layer enables the system to treat its own behavior as **data**.
 
-multiple cognitive seed strategies
+**Key responsibilities:**
+- monitoring dialogue dynamics
+- detecting circular reasoning
+- identifying stagnation or deadlock
+- triggering meta-cognitive intervention when needed
 
-topic-aware style modulation
+Observation occurs **within** the execution loop, not only externally.
 
-conflict and stagnation tracking
+---
 
-Conversation therefore acts as the mechanism through which reasoning evolves.
+## 6) Research System
 
-5️⃣ Observer / Reflection
-
-The observer layer enables the system to treat its own behavior as data.
-
-Key responsibilities:
-
-monitoring dialogue dynamics
-
-detecting circular reasoning
-
-identifying stagnation or deadlock
-
-triggering meta-cognitive intervention when needed
-
-Observation occurs within the execution loop, not only externally.
-
-6️⃣ Research System
-
-When dialogue uncertainty increases, the system can trigger external research.
+When dialogue uncertainty increases, the system can trigger **external research**.
 
 This subsystem provides:
+- topic-grounded web search
+- compact query rewriting
+- controlled context injection
+- cooldown between research operations
 
-topic-grounded web search
+External information is integrated **only when relevant** to the active topic.
 
-compact query rewriting
+---
 
-controlled context injection
-
-cooldown between research operations
-
-External information is integrated only when relevant to the active topic.
-
-🔄 Conceptual Execution Flow
+## 🔄 Conceptual Execution Flow
 
 A simplified view of the system loop:
 
-Input or contextual state is received
+1. Input (or contextual state) is received  
+2. Memory and internal signals are consulted  
+3. Dialogue agents generate responses  
+4. Observer analyzes dialogue dynamics  
+5. Memory and internal state are updated  
+6. The loop repeats — allowing behavior to evolve across time  
 
-Memory and internal signals are consulted
+This cycle creates **continuity** between interactions.
 
-Dialogue agents generate responses
+---
 
-Observer analyzes dialogue dynamics
+## 🧠 CoreMind (Cognitive Module Structure)
 
-Memory and internal state are updated
+In Entelgia **3.x**, the architecture is conceptually organized as a set of cognitive modules:
 
-The loop repeats — allowing behavior to evolve across time
-
-This cycle creates continuity between interactions.
-
-🧠 CoreMind (Cognitive Module Structure)
-
-In Entelgia 3.x the architecture is conceptually organized as a set of cognitive modules:
-
+```text
 CoreMind
-│
 ├── ConsciousCore
 ├── MemoryCore
 ├── EmotionCore
 ├── LanguageCore
 ├── BehaviorCore
 └── ObserverCore
+```
 
 These modules coordinate the system’s reasoning, memory handling, emotional regulation, and reflective observation.
 
-🧭 Design Principles
+---
 
-Several architectural principles guide the project.
+## 🧭 Design Principles
 
-Concepts over Implementation
-
+### Concepts over Implementation
 The focus is on architectural ideas rather than rigid structures.
 
-Loose Coupling
-
+### Loose Coupling
 Components can be replaced, simplified, or removed without breaking the system.
 
-Emergence over Prescription
-
+### Emergence over Prescription
 Behavioral patterns should emerge from structure, not be forced by templates.
 
-Evolution over Stability
-
+### Evolution over Stability
 The architecture evolves as new ideas are tested.
 
-🚫 Not a Classical Framework
+---
+
+## 🚫 Not a Classical Framework
 
 Entelgia is not:
+- a reusable AI library
+- a stable API platform
+- a production-ready framework
 
-a reusable AI library
+Instead, it is a **research architecture** for exploring structured AI cognition.
 
-a stable API platform
+---
 
-a production-ready framework
-
-Instead, it is a research architecture for exploring structured AI cognition.
-
-📝 Closing Note
+## 📝 Closing Note
 
 The architecture is intentionally incomplete.
 
-Its purpose is not to prescribe a final solution, but to provide a structure within which new ideas about memory, dialogue, and internal state can be explored.
+Its purpose is not to prescribe a final solution, but to provide a structure within which new ideas about **memory**, **dialogue**, and **internal state** can be explored.
 
-Last updated: March 2026
-Version: Entelgia 3.0.0
+---
+
+**Last updated:** March 2026  
+**Version:** Entelgia 3.0.0
