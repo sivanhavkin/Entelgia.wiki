@@ -102,7 +102,7 @@ Version | Status | Focus
 </ul>
 <p data-start="2211" data-end="2307">Version 3.0 continues this trajectory while focusing on <strong data-start="2267" data-end="2306">architectural clarity and stability</strong>.</p>
 <hr data-start="2309" data-end="2312">
-<h1 data-section-id="1dnmklu" data-start="2314" data-end="2325">📌 Footer</h1>
+<h1 data-section-id="1dnmklu" data-start="2314" data-end="2325"> </h1>
 <p data-start="2327" data-end="2393">Last Updated: <strong data-start="2341" data-end="2355">March 2026</strong><br data-start="2355" data-end="2358">
 Current Version: <strong data-start="2375" data-end="2393">Entelgia 3.0.0</strong></p>
 <!--EndFragment-->
