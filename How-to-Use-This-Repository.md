@@ -1,24 +1,39 @@
 Entelgia is not intended as a plug-and-play library.
 
-It is an experimental cognitive architecture designed to be studied, explored, and adapted.
+Instead, it is an experimental cognitive architecture designed to be studied, explored, and adapted.
 
 The repository should be viewed as a research platform and reference implementation, not as a finished framework.
 
-You are encouraged to extract ideas, reinterpret components, and reshape the system to suit your own work.
+You are encouraged to:
 
-Recommended Ways to Use This Code
+extract ideas
+
+reinterpret components
+
+reshape the system to suit your own work
+
+🧩 Recommended Ways to Use This Code
 
 Entelgia can be useful in several ways:
 
-• As a reference architecture for systems with persistent internal state
-• As a source of design patterns for agent-based reasoning systems
-• By extracting individual components (e.g., memory systems or dialogue loops)
-• By simplifying or refactoring subsystems to fit new contexts
-• As a conceptual sketch for alternative AI architectures
+Reference Architecture
+Study the system as an example of persistent-state AI design.
 
-The code is intentionally open to reinterpretation.
+Design Patterns
+Explore patterns for agent-based reasoning systems.
 
-You Do Not Need to Use Everything
+Component Extraction
+Reuse specific subsystems (e.g., memory mechanisms or dialogue loops).
+
+Simplification & Refactoring
+Adapt and restructure the code for your own projects.
+
+Conceptual Inspiration
+Treat the architecture as a conceptual sketch for alternative AI designs.
+
+The codebase is intentionally open to reinterpretation.
+
+🔧 You Do Not Need to Use Everything
 
 Entelgia is layered and exploratory by design.
 
@@ -30,25 +45,25 @@ remove subsystems you do not need
 
 rename or reorganize classes
 
-keep a single concept and discard the rest
+keep a single idea and discard the rest
 
 The value of the repository lies in the ideas and structural patterns, not in adopting the entire codebase.
 
-Where to Start
+🚦 Where to Start
 
 If you are exploring the project for the first time, a practical path is:
 
-Read the main agent loop to understand the system flow
+Read the main agent loop to understand the overall system flow
 
-Examine how memory and internal state are represented
+Examine memory and internal state mechanisms
 
-Identify a single mechanism relevant to your own work
+Identify a single concept relevant to your work
 
 Extract or rewrite that component independently
 
 There is no single correct entry point.
 
-Experimental Nature — API Stability
+⚗️ Experimental Nature — API Stability
 
 Entelgia is an evolving research project.
 
@@ -62,15 +77,15 @@ APIs may evolve between versions
 
 Backward compatibility is not a priority.
 
-If you depend on the code, treat it as a snapshot of an evolving architecture rather than a stable dependency.
+If you depend on the code, treat it as a snapshot of an evolving architecture, not a stable external dependency.
 
-Contribution vs Adoption
+🤝 Contribution vs Adoption
 
 Feedback, issues, and discussions are welcome.
 
 However, the project does not require collaboration to be useful.
 
-The primary goal of this repository is:
+The primary goals of this repository are:
 
 exploration
 
@@ -78,9 +93,9 @@ reinterpretation
 
 inspiration
 
-If parts of the system help you think differently or build something new, the project has fulfilled its purpose.
+If the system helps you think differently or build something new, it has served its purpose.
 
-Final Note
+📝 Final Note
 
 Use what is useful.
 Change what does not fit.
