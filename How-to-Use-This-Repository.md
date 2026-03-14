@@ -1,3 +1,5 @@
+How to Use This Repository
+
 Entelgia is not intended as a plug-and-play library.
 
 Instead, it is an experimental cognitive architecture designed to be studied, explored, and adapted.
@@ -12,28 +14,39 @@ reinterpret components
 
 reshape the system to suit your own work
 
-🧩 Recommended Ways to Use This Code
+Recommended Ways to Use This Code
 
-Entelgia can be useful in several ways:
+Entelgia can be useful in several ways.
 
 Reference Architecture
+
 Study the system as an example of persistent-state AI design.
 
 Design Patterns
+
 Explore patterns for agent-based reasoning systems.
 
 Component Extraction
-Reuse specific subsystems (e.g., memory mechanisms or dialogue loops).
 
-Simplification & Refactoring
-Adapt and restructure the code for your own projects.
+Reuse specific subsystems such as:
+
+memory mechanisms
+
+dialogue loops
+
+agent control logic
+
+Simplification and Refactoring
+
+Adapt and restructure subsystems to fit your own projects.
 
 Conceptual Inspiration
+
 Treat the architecture as a conceptual sketch for alternative AI designs.
 
 The codebase is intentionally open to reinterpretation.
 
-🔧 You Do Not Need to Use Everything
+You Do Not Need to Use Everything
 
 Entelgia is layered and exploratory by design.
 
@@ -45,25 +58,25 @@ remove subsystems you do not need
 
 rename or reorganize classes
 
-keep a single idea and discard the rest
+keep a single concept and discard the rest
 
 The value of the repository lies in the ideas and structural patterns, not in adopting the entire codebase.
 
-🚦 Where to Start
+Where to Start
 
 If you are exploring the project for the first time, a practical path is:
 
-Read the main agent loop to understand the overall system flow
+Read the main agent loop to understand the system flow.
 
-Examine memory and internal state mechanisms
+Examine how memory and internal state are represented.
 
-Identify a single concept relevant to your work
+Identify a single mechanism relevant to your needs.
 
-Extract or rewrite that component independently
+Extract or rewrite that component independently.
 
 There is no single correct entry point.
 
-⚗️ Experimental Nature — API Stability
+Experimental Nature — API Stability
 
 Entelgia is an evolving research project.
 
@@ -79,7 +92,7 @@ Backward compatibility is not a priority.
 
 If you depend on the code, treat it as a snapshot of an evolving architecture, not a stable external dependency.
 
-🤝 Contribution vs Adoption
+Contribution vs Adoption
 
 Feedback, issues, and discussions are welcome.
 
@@ -93,9 +106,9 @@ reinterpretation
 
 inspiration
 
-If the system helps you think differently or build something new, it has served its purpose.
+If parts of the system help you think differently or build something new, the project has fulfilled its purpose.
 
-📝 Final Note
+Final Note
 
 Use what is useful.
 Change what does not fit.
