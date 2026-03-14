@@ -1,82 +1,128 @@
-# 🔄 Status & Evolution
+🔄 Status & Evolution
 
-_Entelgia is an ongoing experiment — a system that is constantly evolving in structure, naming, and inner logic._  
-Change is not only expected, but **part of the design**.
+Entelgia is an evolving research architecture.
 
----
+The system is intentionally designed to change, adapt, and refine its internal structure over time as new insights emerge.
 
-## 📊 Current Status
+Evolution is therefore not a side effect of the project — it is part of its design philosophy.
 
-At this stage, Entelgia is best understood as:
+📊 Current Status
 
-- An **exploratory architecture**
-- A **working sketch** (not a finalized system)
-- A space for **testing ideas through code**
+As of Entelgia 3.0.0, the project can be understood as:
 
-> **Learning and refinement are prioritized over completeness or “stability.”**
+• an experimental cognitive architecture
+• a working research platform for studying dialogue-based reasoning
+• a testbed for persistent internal state systems
 
----
+The system is functional and actively used for experimentation, but it remains open to structural evolution.
 
-## 📈 Evolution Over Time
+📈 Evolution Across Versions
 
-As Entelgia evolves, you can expect changes in:
+Entelgia has evolved through several architectural phases.
 
-- Class names and boundaries
-- File structure and organization
-- Internal representations (memory, state)
-- Execution flow & core responsibilities
+Early Development
 
-These changes are **intentional**.  
-They reflect evolving understanding — not instability or indecision.
+Initial versions focused on building a minimal dialogue system and exploring agent interaction.
 
----
+Version 2.x
 
-## ⛔ No Backward Compatibility Guarantee
+The 2.x series expanded the architecture significantly:
 
-This project is **not** concerned with maintaining backward compatibility.  
-If you rely on this code, treat it as:
+persistent memory systems (STM + LTM)
 
-- A **reference**
-- A **source of ideas**
-- A **snapshot in time**
+emotion and internal signal tracking
 
-_Not as a stable dependency!_
+dream-cycle memory resurfacing
 
----
+dialogue context enrichment
 
-## 🧭 Direction, Not Roadmap
+observer-based diagnostics
 
-There is **no fixed roadmap**.  
+circularity detection and stagnation metrics
+
+This phase explored how internal signals influence system behavior over time.
+
+Version 3.0
+
+Version 3.0.0 marks a transition toward a coherent cognitive architecture.
+
+Major architectural elements now include:
+
+CoreMind modular cognitive structure
+
+integrated observer diagnostics
+
+topic-grounded research engine
+
+structured dialogue system with cognitive seed strategies
+
+enhanced memory and emotional signal integration
+
+The focus of this stage is architectural integration and conceptual clarity.
+
+⛔ Backward Compatibility
+
+Because Entelgia is a research project, backward compatibility is not guaranteed.
+
+Changes may occur in:
+
+class names
+
+module boundaries
+
+internal data structures
+
+execution flow
+
+If you rely on this repository, it should be treated as:
+
+a reference implementation
+
+a source of architectural ideas
+
+a snapshot of a specific stage in the project’s evolution
+
+rather than a stable external dependency.
+
+🧭 Direction, Not Roadmap
+
+Entelgia does not follow a strict feature roadmap.
+
 Development is guided by:
 
-- Conceptual clarity
-- Internal coherence
-- Emergent insights from experimentation
+conceptual clarity
 
-> Features may be added, removed, or reshaped as needed — always in service of the core intent.
+architectural coherence
 
----
+insights emerging from experimentation
 
-## 👥 Relationship to Users
+Features may therefore appear, evolve, or disappear as the architecture develops.
 
-You are **not expected to**:
+👥 Relationship to Users
 
-- Track ongoing changes
-- Keep your fork in sync
-- Follow the project’s evolution
+Users are not expected to track every change.
 
-If something here helps you — **take it, adapt it, and move forward independently.**
+You are free to:
 
----
+fork the project
 
-## 📝 Closing Perspective
+extract useful components
 
-Entelgia is **not** growing toward a predefined destination.  
-It is **evolving through open-ended exploration**.
+adapt the architecture independently
 
-> What remains constant?  
-> **A focus on internal structure, memory, and reflection as foundations for intelligent behavior.**
+reinterpret ideas in your own systems
 
----
+Keeping a fork synchronized with the original repository is optional.
 
-_Last updated: 2026-02-15_
+📝 Closing Perspective
+
+Entelgia is not moving toward a predetermined final form.
+
+Instead, it evolves through continuous exploration of internal structure, memory, dialogue, and reflection.
+
+What remains constant is the core hypothesis:
+
+Intelligent behavior emerges from structured internal state.
+
+Last updated: March 2026
+Version: Entelgia 3.0.0
