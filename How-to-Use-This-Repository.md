@@ -1,76 +1,92 @@
-# How to Use This Repository
+How to Use This Repository
 
-_This codebase is not intended for plug-and-play use._
+Entelgia is not intended as a plug-and-play library.
 
-Entelgia is an experimental, flexible platform designed to be **read, explored, extracted from, and adapted** to new contexts.  
-You **do not** need to understand or use the entire system to benefit from it.
+It is an experimental cognitive architecture designed to be studied, explored, and adapted.
 
----
+The repository should be viewed as a research platform and reference implementation, not as a finished framework.
 
-## ✅ Recommended Ways to Use This Code
+You are encouraged to extract ideas, reinterpret components, and reshape the system to suit your own work.
 
-You are encouraged to use Entelgia in any of these ways:
+Recommended Ways to Use This Code
 
-- **As a reference architecture** for building systems with persistent state and agent-based design.
-- **For ideas and patterns** — not as a strict ready-made solution.
-- **By extracting components**, e.g. memory handling or agent loops, for your own needs.
-- **By simplifying or refactoring** selected parts to suit your use-case.
-- **As a sketch, not a framework** — fork, modify, and reshape as you wish.
+Entelgia can be useful in several ways:
 
----
+• As a reference architecture for systems with persistent internal state
+• As a source of design patterns for agent-based reasoning systems
+• By extracting individual components (e.g., memory systems or dialogue loops)
+• By simplifying or refactoring subsystems to fit new contexts
+• As a conceptual sketch for alternative AI architectures
 
-## 🧩 You Do Not Need to Use Everything
+The code is intentionally open to reinterpretation.
 
-Entelgia is **layered and exploratory** on purpose.  
-It is perfectly valid to:
+You Do Not Need to Use Everything
 
-- Ignore code that’s not relevant
-- Remove unneeded modules or features
-- Rename classes and restructure files
-- Keep only a single idea and discard the rest
+Entelgia is layered and exploratory by design.
 
-> **The value here is in concepts – not completeness.**
+You can safely:
 
----
+ignore modules that are not relevant
 
-## 🚦 Where to Start
+remove subsystems you do not need
 
-If you’re new to the project:
+rename or reorganize classes
 
-1. **Read the main agent loop** to understand overall flow
-2. **Examine how memory and internal state are represented**
-3. **Identify a single relevant concept** for your needs
-4. **Extract or rewrite that piece in isolation**
+keep a single concept and discard the rest
 
-There’s no “correct” entry point.
+The value of the repository lies in the ideas and structural patterns, not in adopting the entire codebase.
 
----
+Where to Start
 
-## ⚗️ Experimental Nature — API Stability
+If you are exploring the project for the first time, a practical path is:
 
-- This project is always evolving.
-- Names, structures, and class boundaries may change at any time.
-- **Backward compatibility and stable APIs are _not_ priorities.**
-- If you depend on this code, treat it as a _snapshot_ rather than a versioned dependency.
+Read the main agent loop to understand the system flow
 
----
+Examine how memory and internal state are represented
 
-## 🤝 Contribution vs. Adoption
+Identify a single mechanism relevant to your own work
 
-- You are welcome to open issues, ask questions, or share thoughts.
-- **However, there’s no expectation/requirement to contribute.**
-- The *primary goal* of this repo is adoption, reinterpretation, and inspiration — not collaboration or maintenance.
+Extract or rewrite that component independently
 
-> _If this code helps you think differently or build something new, it has served its purpose._
+There is no single correct entry point.
 
----
+Experimental Nature — API Stability
 
-## 📝 Final Note
+Entelgia is an evolving research project.
 
-- **Use what is useful.**
-- **Change what does not fit.**
-- **Let the rest go.**
+Because of this:
 
----
+class structures may change
 
-_Last updated: 2026-02-15_
+modules may be reorganized
+
+APIs may evolve between versions
+
+Backward compatibility is not a priority.
+
+If you depend on the code, treat it as a snapshot of an evolving architecture rather than a stable dependency.
+
+Contribution vs Adoption
+
+Feedback, issues, and discussions are welcome.
+
+However, the project does not require collaboration to be useful.
+
+The primary goal of this repository is:
+
+exploration
+
+reinterpretation
+
+inspiration
+
+If parts of the system help you think differently or build something new, the project has fulfilled its purpose.
+
+Final Note
+
+Use what is useful.
+Change what does not fit.
+Let the rest go.
+
+Last updated: March 2026
+Version: Entelgia 3.0.0
